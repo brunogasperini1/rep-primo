@@ -304,7 +304,8 @@ section{ padding:88px 0; }
   grid-template-columns:1fr;
 }
 @media(min-width:760px){ .footer-grid{ grid-template-columns:1.3fr 1fr 1fr; } }
-.footer-brand img{ height:40px; margin-bottom:14px; }
+.footer-logo{ margin-bottom:16px; }
+.footer-brand img{ height:38px; margin-bottom:0; }
 .footer-brand p{ color:var(--cream-dim); font-size:.9rem; max-width:320px; }
 .footer-col h4{ font-family:var(--sans); font-size:.85rem; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); margin-bottom:14px; }
 .footer-col a, .footer-col p{ display:block; color:var(--cream-dim); font-size:.92rem; margin-bottom:10px; }
@@ -353,7 +354,8 @@ body{ padding-bottom:78px; }
   background:radial-gradient(circle at 50% 0%, rgba(209,167,92,.15), transparent 55%), var(--ink);
 }
 .thanks-box{ max-width:520px; }
-.thanks-box img{ height:52px; margin:0 auto 26px; }
+.thanks-brand{ justify-content:center; margin-bottom:26px; }
+.thanks-brand img{ height:44px; }
 .thanks-box svg.check{ width:64px; height:64px; color:var(--gold); margin-bottom:18px; }
 .thanks-box h1{ font-size:2.1rem; color:var(--cream); }
 .thanks-box p{ color:var(--cream-dim); }
