@@ -361,15 +361,18 @@ section{ padding:88px 0; }
 body{ padding-bottom:78px; }
 @media(min-width:860px){ body{ padding-bottom:0; } }
 
-/* Whatsapp float (desktop) */
+/* Whatsapp float */
 .wa-float{
-  position:fixed; right:24px; bottom:24px; z-index:95;
-  width:58px; height:58px; border-radius:50%;
-  background:#25d366; display:none; align-items:center; justify-content:center;
+  position:fixed; right:16px; bottom:calc(90px + env(safe-area-inset-bottom)); z-index:95;
+  width:54px; height:54px; border-radius:50%;
+  background:#25d366; display:flex; align-items:center; justify-content:center;
   box-shadow:0 10px 24px rgba(0,0,0,.35);
 }
-.wa-float svg{ width:28px; height:28px; color:#fff; }
-@media(min-width:860px){ .wa-float{ display:flex; } }
+.wa-float svg{ width:26px; height:26px; color:#fff; }
+@media(min-width:860px){
+  .wa-float{ right:24px; bottom:24px; width:58px; height:58px; }
+  .wa-float svg{ width:28px; height:28px; }
+}
 
 /* reveal animation */
 .reveal{ opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease; }
